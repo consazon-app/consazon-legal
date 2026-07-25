@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Eliminar tu cuenta | ConSazón</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #ffffff;
+        --fg: #1c1f26;
+        --muted: #5c6472;
+        --line: #e3e6eb;
+        --accent: #12a074;
+        --card: #f6f8f9;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #14171c;
+          --fg: #e8eaee;
+          --muted: #9aa3b2;
+          --line: #2a2f38;
+          --accent: #41cc9b;
+          --card: #1b1f26;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 2.5rem 1.25rem 4rem;
+        background: var(--bg);
+        color: var(--fg);
+        font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+          sans-serif;
+      }
+      main {
+        max-width: 44rem;
+        margin: 0 auto;
+      }
+      h1 {
+        font-size: 1.85rem;
+        line-height: 1.25;
+        margin: 0 0 0.4rem;
+      }
+      h2 {
+        font-size: 1.2rem;
+        margin: 2.4rem 0 0.75rem;
+        padding-top: 1.4rem;
+        border-top: 1px solid var(--line);
+      }
+      h3 {
+        font-size: 1rem;
+        margin: 1.6rem 0 0.5rem;
+      }
+      .sub {
+        color: var(--muted);
+        margin: 0 0 2rem;
+      }
+      ol,
+      ul {
+        padding-left: 1.3rem;
+      }
+      li {
+        margin: 0.4rem 0;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 0.75rem;
+        padding: 1rem 1.25rem;
+        margin: 1rem 0;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 1rem 0;
+        font-size: 0.95rem;
+      }
+      th,
+      td {
+        text-align: left;
+        vertical-align: top;
+        padding: 0.6rem 0.75rem;
+        border-bottom: 1px solid var(--line);
+      }
+      th {
+        color: var(--muted);
+        font-weight: 600;
+      }
+      .scroll {
+        overflow-x: auto;
+      }
+      a {
+        color: var(--accent);
+      }
+      footer {
+        margin-top: 3rem;
+        padding-top: 1.25rem;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Eliminar tu cuenta de ConSazón</h1>
+      <p class="sub">
+        Esta página explica cómo solicitar la eliminación de tu cuenta de <strong>ConSazón</strong>
+        y qué ocurre con tus datos. Última actualización: 24 de julio de 2026.
+      </p>
+
+      <h2>Cómo eliminar tu cuenta</h2>
+
+      <h3>Opción 1 · Desde la app (inmediato)</h3>
+      <ol>
+        <li>Abre <strong>ConSazón</strong> e inicia sesión.</li>
+        <li>Ve a la pestaña <strong>Perfil</strong>.</li>
+        <li>Baja hasta el final y toca <strong>Eliminar cuenta</strong>.</li>
+        <li>Confirma en el aviso. La eliminación es permanente y no se puede deshacer.</li>
+      </ol>
+      <div class="card">
+        Si la app te pide volver a iniciar sesión, es una medida de seguridad: cierra sesión, entra
+        de nuevo y repite el proceso. Firebase exige una sesión reciente para eliminar una cuenta.
+      </div>
+
+      <h3>Opción 2 · Por correo (si ya no puedes entrar)</h3>
+      <ol>
+        <li>
+          Escribe a <a href="mailto:consazonoficial@gmail.com">consazonoficial@gmail.com</a> desde
+          la dirección de correo asociada a tu cuenta.
+        </li>
+        <li>Usa el asunto <strong>Eliminar mi cuenta</strong>.</li>
+        <li>Indica el correo o el nombre de usuario con el que te registraste.</li>
+      </ol>
+      <p>
+        Verificamos que la solicitud provenga de la persona titular y completamos la eliminación en
+        un plazo máximo de <strong>30 días</strong>.
+      </p>
+
+      <h2>Qué datos se eliminan</h2>
+      <p>Al eliminar tu cuenta se borran de forma permanente:</p>
+      <ul>
+        <li>Tu cuenta de acceso: correo electrónico y el vínculo con tu cuenta de Google.</li>
+        <li>Tu perfil: nombre visible, foto, biografía, avatar, marco y puntuación de ranking.</li>
+        <li>Tus recetas publicadas, con sus ingredientes, pasos y datos asociados.</li>
+        <li>Tus comentarios y respuestas en cualquier receta.</li>
+        <li>Tus «me gusta» y tus calificaciones con estrellas.</li>
+        <li>Los mensajes que enviaste en los chats privados.</li>
+        <li>Tus notificaciones, tu lista de personas bloqueadas y tus relaciones de seguimiento.</li>
+        <li>Tus listas y colecciones guardadas en el dispositivo.</li>
+      </ul>
+
+      <h2>Qué se conserva y por cuánto tiempo</h2>
+      <div class="scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Dato</th>
+              <th>Motivo</th>
+              <th>Retención</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Reportes de moderación que enviaste sobre contenido de otras personas</td>
+              <td>Prevención de abusos y seguridad de la comunidad</td>
+              <td>Hasta 12 meses</td>
+            </tr>
+            <tr>
+              <td>Mensajes que otras personas te enviaron en un chat</td>
+              <td>Son contenido de su autoría y permanecen en su copia de la conversación</td>
+              <td>Indefinida, salvo que esa persona los borre</td>
+            </tr>
+            <tr>
+              <td>Registro de sanciones, si tu cuenta estaba suspendida al momento de eliminarla</td>
+              <td>Impedir que una suspensión activa se evada creando otra cuenta</td>
+              <td>Hasta que venza la suspensión</td>
+            </tr>
+            <tr>
+              <td>Imágenes que subiste, alojadas en nuestro proveedor de almacenamiento</td>
+              <td>Se eliminan mediante un proceso manual posterior</td>
+              <td>Hasta 30 días</td>
+            </tr>
+            <tr>
+              <td>Copias de seguridad técnicas, cuando existan</td>
+              <td>Recuperación ante fallos</td>
+              <td>Hasta 30 días</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Los conteos agregados y anónimos de una receta (número total de «me gusta» o de votos) no
+        permiten identificarte y pueden conservarse como estadística.
+      </p>
+
+      <h2>Eliminar solo algunos datos, sin borrar tu cuenta</h2>
+      <p>
+        No necesitas eliminar tu cuenta para borrar tu contenido. Dentro de la app puedes eliminar
+        en cualquier momento, de forma individual y permanente:
+      </p>
+      <ul>
+        <li>Cualquiera de tus recetas, desde la receta o desde <strong>Mis recetas</strong>.</li>
+        <li>Tus comentarios, con el botón de eliminar que aparece junto a cada uno.</li>
+        <li>Tus mensajes de chat, manteniendo pulsado el mensaje.</li>
+        <li>Tus colecciones y tu lista de compras.</li>
+      </ul>
+      <p>
+        Si prefieres que lo hagamos nosotros, escríbenos a
+        <a href="mailto:consazonoficial@gmail.com">consazonoficial@gmail.com</a> indicando qué datos
+        quieres eliminar.
+      </p>
+
+      <footer>
+        ConSazón ·
+        <a href="privacidad.html">Política de Privacidad</a> ·
+        <a href="terminos.html">Términos de Servicio</a> ·
+        <a href="mailto:consazonoficial@gmail.com">consazonoficial@gmail.com</a>
+      </footer>
+    </main>
+  </body>
+</html>
